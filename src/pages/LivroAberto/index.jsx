@@ -264,7 +264,7 @@ function LivroAberto() {
 
             <button
                 className={styles.voltar}
-                onClick={() => navigate(-1)}
+                onClick={() => navigate(`/Home`) }
             >
                 <ArrowLeft size={20} />
                 Voltar

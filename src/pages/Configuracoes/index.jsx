@@ -5,10 +5,6 @@ import { useTheme } from "../../Tema/themeContext.jsx";
 import {
   Settings,
   User,
-  BadgeCheck,
-  Bookmark,
-  Feather,
-  Flame,
   Star,
   Sun,
   Moon,
@@ -18,36 +14,9 @@ import {
   Bell,
   Shield,
   ChevronRight,
-  Pencil,
   LogOut,
 } from "lucide-react";
 
-const estatisticas = [
-  {
-    titulo: "Obras salvas",
-    valor: "23",
-    extra: "+4 este mês",
-    icone: <Bookmark size={24} />,
-  },
-  {
-    titulo: "Obras escritas",
-    valor: "7",
-    extra: "+1 este mês",
-    icone: <Feather size={24} />,
-  },
-  {
-    titulo: "Sequência",
-    valor: "8 dias",
-    extra: "Melhor: 16 dias",
-    icone: <Flame size={24} />,
-  },
-  {
-    titulo: "XP acumulado",
-    valor: "24.850",
-    extra: "Top 18%",
-    icone: <Star size={24} />,
-  },
-];
 
 const aparencia = [
   {
@@ -61,29 +30,6 @@ const aparencia = [
     descricao: "Ideal para leituras noturnas",
     valor: "escuro",
     icone: <Moon size={28} />,
-  },
-];
-
-const seguranca = [
-  {
-    titulo: "Alterar senha",
-    descricao: "Atualize sua senha de acesso.",
-    icone: <Lock size={22} />,
-  },
-  {
-    titulo: "Gerenciar dispositivos",
-    descricao: "Veja onde sua conta está conectada.",
-    icone: <Smartphone size={22} />,
-  },
-  {
-    titulo: "Privacidade",
-    descricao: "Controle quem pode visualizar seu perfil.",
-    icone: <Shield size={22} />,
-  },
-  {
-    titulo: "Notificações",
-    descricao: "Configure avisos e lembretes.",
-    icone: <Bell size={22} />,
   },
 ];
 

@@ -554,7 +554,8 @@ function Leitura() {
         <button
           type="button"
           className={styles.voltar}
-          onClick={() => navigate(-1)}
+          /*onClick={() => navigate(`/Home`) }*/
+          onClick={() => navigate(`/livro/${id}`) }
         >
           <ArrowLeft size={19} />
           <span>Voltar</span>

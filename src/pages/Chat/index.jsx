@@ -528,16 +528,8 @@ function Chat() {
     }
   };
 
-  /* =======================================================
-     RENDER
-  ======================================================= */
-
   return (
     <div className={styles.container}>
-
-      {/* ===================================================
-          HEADER
-      =================================================== */}
 
       <header className={styles.header}>
 
@@ -553,15 +545,8 @@ function Chat() {
 
       </header>
 
-      {/* ===================================================
-          ÁREA DO CHAT
-      =================================================== */}
-
       <section className={styles.chatArea}>
 
-        {/* =================================================
-            SIDEBAR
-        ================================================== */}
 
         <aside className={styles.sidebar}>
 
@@ -657,7 +642,6 @@ function Chat() {
                     }
                   >
 
-                    {/* AVATAR */}
 
                     <Avatar
                       nome={item.nome}
@@ -843,15 +827,6 @@ function Chat() {
                   <strong>
                     {conversaAtual.nome}
                   </strong>
-
-                  <span>
-                    {conversaAtual.grupo
-                      ? "Grupo"
-                      : conversaAtual.online
-                      ? "Online"
-                      : "Offline"}
-                  </span>
-
                 </div>
 
                 {/* EXCLUIR */}
