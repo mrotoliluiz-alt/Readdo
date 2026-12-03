@@ -203,8 +203,13 @@ function Landing() {
 
     </div>
 
-            </section>
+        </section>
 
+<div className={styles.rodape}>
+        <p>
+            @Todos os direitos reservados.
+        </p>
+</div>
         </div>
     );
 }
