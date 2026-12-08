@@ -604,12 +604,13 @@ function Perfil() {
             <div className={styles.profileInfo}>
               <div className={styles.nomeLinha}>
                 <h2 key={us.id}>{us.nome}</h2>
-
                 <BadgeCheck
                   size={18}
                   color="#4f7cff"
                   fill="rgba(79,124,255,0.12)"
                 />
+
+                <h2 key={us.id}>usuario id: {us.id}</h2>
               </div>
 
               <p key={us.id} className={styles.nivel}>
