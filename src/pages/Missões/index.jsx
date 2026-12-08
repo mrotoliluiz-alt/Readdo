@@ -1911,49 +1911,7 @@ function Missoes() {
                             <Check size={16} />
                             Concluída
                           </span>
-                        ) : (
-                          <button
-                            type="button"
-                            onClick={async () => {
-                              const cumprida =
-                                await verificarMissao(missao);
-                              if (!cumprida) {
-                                return;
-                              }
-
-                              setMissoesSemanaisConcluidas(
-                                (anteriores) => {
-                                  if (
-                                    anteriores.includes(
-                                      String(missao.id)
-                                    )
-                                  ) {
-                                    return anteriores;
-                                  }
-
-                                  const novas = [
-                                    ...anteriores,
-                                    String(missao.id),
-                                  ];
-                                  localStorage.setItem(
-                                    chaveMissoesSemanaisConcluidas,
-                                    JSON.stringify(novas)
-                                  );
-                                  registrarAtividadeMissao(
-                                    usuarioId,
-                                    missao,
-                                    "semanal"
-                                  );
-                                  atualizarProgressoUsuario(missao);
-                                  return novas;
-                                }
-                              );
-                            }}
-                          >
-                            Verificar missão
-                            <ChevronRight size={16} />
-                          </button>
-                        )}
+                        ) : null}
                       </div>
                     </article>
                   );
